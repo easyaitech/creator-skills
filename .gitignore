@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env*
+.git-tidy-reap
+.settings/
+profile.json
+episode.json
+PROJECT-MEMORY.md
+内容/
+素材库/
+参考作品/
+交付/
+*.db
+*.log
