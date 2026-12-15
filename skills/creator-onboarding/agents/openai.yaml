@@ -1,0 +1,3 @@
+interface:
+  display_name: "创作者初始化"
+  short_description: "一次聊一个问题，确认账号定位与创作边界，保存并恢复已确认的个人设置"
